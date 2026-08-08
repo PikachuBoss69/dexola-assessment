@@ -40,6 +40,7 @@ const checkPort = async (port, maxPort = 65535) => {
     app.use('/api/items', require('./routes/items'));
     app.use('/api/stats', require('./routes/stats'));
     app.use('/api/ApiTest', require('./routes/ApiTest'));
+    app.use('/api/AnujApiTest', require('./routes/AnujApiTest'));
 
     require('./config/dbHandler.js').connect();
 

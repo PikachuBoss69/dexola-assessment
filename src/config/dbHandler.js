@@ -1,5 +1,4 @@
 const mongoose = require("mongoose");
-const toJson = require("mongoose-json-format");
 const connectDB = require("./db.js");
 
 const dbHandler = {
@@ -39,6 +38,7 @@ const dbHandler = {
 
   // jsonPlugin
   timePlugin: async (schema) => {
+    const { default: toJson } = await import("mongoose-json-format");
     schema.plugin(toJson);
   },
   // list all plugins
