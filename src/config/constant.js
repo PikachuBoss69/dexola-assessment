@@ -1,5 +1,5 @@
 // Public RPC endpoints — no API key required
-const EthMainnet      = "https://cloudflare-eth.com"
+const EthMainnet      = "https://ethereum-rpc.publicnode.com"
 const PolygonMainnet  = "https://polygon-rpc.com"
 const BscMainnet      = "https://bsc-dataseed.binance.org"
 const ArbitrumMainnet = "https://arb1.arbitrum.io/rpc"
